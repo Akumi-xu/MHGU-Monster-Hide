@@ -1,0 +1,23 @@
+怪物显隐 v0.3-Relink · Relink Runtime Mods · MHGU 1.4.0
+
+在离线单人任务中，按住 L，再按十字键左或右，分别隐藏或恢复当前列表的第一只或第二只大型怪物。隐藏期间暂停该怪物行动。换区、放弃任务时自动解除，已开始的攻击可能在恢复后继续。
+
+修复旧版在 SDK 任务中把小怪填进怪物链表首尾，导致大型怪物不活动、放弃任务黑屏的问题。新版只切换目标的更新和显示标志，保留怪物体型及原生链表。
+
+完全退出游戏，备份原有 runtime_mods/monster-hide。把 ZIP 解压到当前 Relink 数据根目录，合并同名目录，在 Runtime Mods 列表启用 monster-hide 后重启。保留已有 SDK 与资源加载顺序。请勿同时加载同功能的旧插件。
+
+原有按键配置会保留。首次自定义时，把 runtime_mods/monster-hide/romfs/nativeNX/plugins/monster_hide.ini.example 复制为同目录的 monster_hide.ini，编辑并重启。回退时停用新版并恢复备份。
+
+适用于 Windows x64 和 Android ARM64，要求 Relink 原生 ABI 17 / 992。Windows 已在 a2f1aae 上离线验证。Android 仅编译，联机未验证。
+
+Monster Visibility v0.3-Relink · Relink Runtime Mods · MHGU 1.4.0
+
+In offline solo hunts, hold L and press D-pad Left or Right to hide or restore the first or second large monster. Hiding pauses that monster. Changing areas or abandoning the quest clears the toggle. A paused attack can resume immediately.
+
+Fixes missing monsters and a hang on abandonment caused by incorrect list edits in SDK hunts. The update and draw flags now affect only the selected monster. Its size and the list remain intact.
+
+Exit the game and back up runtime_mods/monster-hide. Extract this ZIP into your active Relink data root. Merge folders, enable monster-hide in Runtime Mods and restart. Keep your SDK and resource order. Disable older copies of the same plugin.
+
+Your existing key bindings are preserved. To customize the defaults, copy runtime_mods/monster-hide/romfs/nativeNX/plugins/monster_hide.ini.example to monster_hide.ini in the same folder. Edit it and restart. To roll back, disable the new version and restore the backup.
+
+Windows x64 and Android ARM64 share this package. Requires Relink native ABI 17 / 992. Tested offline on Windows a2f1aae. Android was compiled only. Multiplayer was not tested.
